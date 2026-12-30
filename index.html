@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#34251b">
+  <title>Vermeil — Tic-Tac-Toe</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <main class="page">
+    <header class="heading">
+      <h1>Tic-Tac-Toe</h1>
+      <p class="subtitle">Kamu melawan Vermeil</p>
+    </header>
+
+    <section id="notice" class="notice" role="status" aria-live="polite" hidden></section>
+
+    <section id="game" class="game" hidden>
+      <div class="players">
+        <div class="player">
+          <span class="symbol chalk-x">X</span>
+          <span><strong>X</strong><small>Kamu</small></span>
+        </div>
+        <div class="player">
+          <span class="symbol chalk-o">O</span>
+          <span><strong>O</strong><small>Vermeil (Minimax)</small></span>
+        </div>
+      </div>
+
+      <div id="status" class="status" aria-live="polite">Giliranmu.</div>
+
+      <div id="board" class="board" role="grid" aria-label="Papan Tic-Tac-Toe">
+        <button class="cell" data-cell="0" aria-label="Kotak 1" role="gridcell"></button>
+        <button class="cell" data-cell="1" aria-label="Kotak 2" role="gridcell"></button>
+        <button class="cell" data-cell="2" aria-label="Kotak 3" role="gridcell"></button>
+        <button class="cell" data-cell="3" aria-label="Kotak 4" role="gridcell"></button>
+        <button class="cell" data-cell="4" aria-label="Kotak 5" role="gridcell"></button>
+        <button class="cell" data-cell="5" aria-label="Kotak 6" role="gridcell"></button>
+        <button class="cell" data-cell="6" aria-label="Kotak 7" role="gridcell"></button>
+        <button class="cell" data-cell="7" aria-label="Kotak 8" role="gridcell"></button>
+        <button class="cell" data-cell="8" aria-label="Kotak 9" role="gridcell"></button>
+      </div>
+
+      <button id="restart" class="restart" type="button" hidden>Main lagi</button>
+      <p class="footnote">Permainan ini menggunakan Minimax. Vermeil tidak akan memilih langkah secara acak.</p>
+    </section>
+
+    <footer>VERMEIL BOT</footer>
+  </main>
+  <script src="/game.js" defer></script>
+</body>
+</html>
